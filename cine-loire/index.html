@@ -59,26 +59,27 @@
       <h2>Tarifs</h2>
       <!-- À toi 2 -->
       <table>
-        <tr>
-          <td>Public</td>
+        <caption>Prix d'une place, toute séances</caption>
+        <thead>
+          <th scope="col">Public</th>
           <td>Quand ?</td>
           <td>Prix</td>
-        </tr>
-        <tr>
-          <td>Plein tarif</td>
+        </thead>
+        <tbody>
+          <th scope="row">Plein tarif</th>
           <td>Tous les jours</td>
-          <td>9 €</td>
-        </tr>
+          <td><span class="prix">9 €</span></td>
         <tr>
-          <td>Étudiant</td>
+          <th scope="row">Étudiant</th>
           <td>Du lundi au jeudi</td>
-          <td>5 €</td>
+          <td><span class="prix">5 €</span></td>
         </tr>
         <tr>
-          <td>Moins de 14 ans</td>
+          <th scope="row">Moins de 14 ans</th>
           <td>Tous les jours</td>
-          <td>4,50 €</td>
+          <td><span class="prix">4,50 €</span></td>
         </tr>
+        </tbody>
       </table>
     </section>
 
@@ -86,18 +87,31 @@
       <h2>Réserver</h2>
       <!-- À toi 3 et 4 -->
       <form action="/reserver" method="post">
-        Nom
-        <input type="text" id="nom" name="nom">
-        E-mail
-        <input type="text" id="email" name="email">
-        Date
-        <input type="text" id="date" name="date">
-        Nombre de places
-        <input type="text" id="places" name="places">
-        Message
-        <input type="text" id="message" name="message">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+        <br>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required>
+        <br>
+        <label for="places">Nombre de places</label>
+        <input type="number" id="places" name="places" max="5" min="1" required>
+        <br>
+        <label for="message">Message</label>
+        <textarea id="message" name="message"></textarea>
+        <br>
+        <input type="checkbox" id="lettre" name="lettre">
+        <label for="lettre">Recevoir le programme</label>
+        <br>
+        <input type="radio" id="plein" name="tarif">
+        <label for="plein">Plein</label>
+        <input type="radio" name="tarif" id="etudiant">
+        <label for="etudiant">Etudiant</label>
+        <br>
+        <button type="submit">Réserver</button>
       </form>
-      <button>Réserver</button>
     </section>
 
     <aside id="faq">
