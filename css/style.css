@@ -1,0 +1,106 @@
+:root {
+  --noir: #111111;
+  --violet: #4B00EB;
+  --jaune: #DDF849;
+  --fond: #F4F4F6;
+  --gris: #666666;
+  --rayon: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+  background-color: var(--noir);
+  color: #F4F4F6;
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--jaune); text-decoration: none;}
+
+/* ---------- En-tête et menu ---------- */
+body > header {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 14px 6%;
+  color: #FFFFFF;
+  background-color: #000C91;
+}
+nav ul {
+  list-style: none; flex-wrap: wrap; margin: 0; padding: 0;
+  display: flex;
+  gap: 6px;
+}
+nav a {
+  display: block; padding: 6px 14px; border-radius: 999px;
+  background-color: #4B00EB;
+  color: #fff; text-decoration: none; font-weight: 600;
+}
+nav a:hover { background: #7E33FD; color: #000000; }
+
+/* ---------- Contenu principal ---------- */
+main { max-width: 1000px; margin: 0 auto; padding: 24px 5% 48px; }
+h1 { font-size: 2.2rem; margin: 10px 0 20px; }
+h1::after { content: ""; display: block; width: 70px; height: 6px; margin-top: 8px; background: var(--jaune); border-radius: 3px; }
+h2 { font-size: 1.6rem; margin: 0 0 16px; }
+main > section { margin: 48px 0; }
+
+/* ---------- Cartes ---------- */
+.carteul{
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  gap: 40px;
+}
+
+.carte{
+  border-radius: 14px;
+  min-width: 220px;
+}
+
+.carte .titre{
+  background-color: var(--jaune);
+  padding: 14px;
+  border-radius: 14px 14px 0px 0px;
+  color: #111111;
+}
+
+.carte .titre1 .link{
+  color: #111111;
+}
+.carte .titre1 .link:hover{
+  background-color: #7E33FD;
+  padding: 5px 0px;
+  border-radius: 999px;
+}
+
+.carte .descri{
+  background-color: var(--fond);
+  padding: 5px 14px;
+  color: #111111;
+  border-radius: 0px 0px 14px 14px;
+}
+
+.carte .titre2{
+  background-color: #4B00EB;
+}
+
+
+/* ---------- Encadré ---------- */
+aside {
+  margin: 48px 0; padding: 20px 24px;
+  background-color: #DDF849;
+  border-radius: 14px;
+  border-left: 8px solid #4B00EB;
+  /* BONUS B : l'encadré « Le saviez-vous ? »
+     - fond jaune (#DDF849), coins arrondis de 14px
+     - une épaisse barre violette à gauche : border-left: 8px solid #4B00EB; */
+}
+aside h2 { margin-bottom: 4px; }
+
+/* ---------- Pied de page ---------- */
+body > footer { background: var(--noir); color: #bbb; text-align: center; padding: 28px 6%; }
+body > footer a { color: var(--jaune); }
+address { font-style: normal; }

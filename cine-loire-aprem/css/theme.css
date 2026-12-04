@@ -26,7 +26,6 @@ body {
 
 
 img { max-width: 100%; display: block; }
-a { color: var(--violet); }
 
 /* ---------- En-tête et menu ---------- */
 body > header {
