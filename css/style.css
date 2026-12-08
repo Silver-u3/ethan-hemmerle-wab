@@ -15,6 +15,8 @@ body {
   font-family: Arial, sans-serif;
   background-color: var(--noir);
   color: #F4F4F6;
+  transition:background .5s,transform .3s;
+  transition:color .5s,transform .3s;
 }
 
 img { max-width: 100%; display: block; }
@@ -28,6 +30,47 @@ body > header {
   color: #FFFFFF;
   background-color: #000C91;
 }
+
+.menu { display: flex; gap: 20px; }
+#burger { 
+  background: #4b00eb; 
+  color: white;
+  padding: 10px 15px; 
+  border: none; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  display: block; }
+.entete { flex-wrap: wrap; }
+.menu { display: none; width: 100%; flex-direction: column; }
+.menu.ouverte { display: flex; margin-top: 16px; }
+#theme{
+  background:#4b00eb;
+  color:white;
+  border:0;
+  border-radius:30px;
+  padding:14px 22px;
+  font:inherit;
+  cursor:pointer;
+  transition:background .5s,transform .3s;
+}
+body.light{background:#ffffff;color: #111111;}
+body.light h1{color: #111111;}
+body.light h2{color: #111111;}
+body.light article{background:#a599ff;transform:translateY(-8px);box-shadow:0 15px 40px #666666;}
+body.light .tag{color:#ddf849;}
+body.light #theme{background:#d9ff00;color:#111111;}
+body.light #burger{background: #d9ff00; color: #111111;}
+body.light a{background: #d9ff00; color: #111111;}
+body.light h1::after{background-color: #d9ff00;}
+body.light header{background-color: #ffa600;}
+body.light a:hover{background-color: #DDF849;}
+body.light a #logo{background-color: #ffa600;}
+body.light a #logo:hover{background-color: #ffa600;}
+body.light footer{background-color: #d9ff00;}
+button:hover{
+  transform:scale(1.04)
+}
+
 nav ul {
   list-style: none; flex-wrap: wrap; margin: 0; padding: 0;
   display: flex;
@@ -38,12 +81,17 @@ nav a {
   background-color: #4B00EB;
   color: #fff; text-decoration: none; font-weight: 600;
 }
-nav a:hover { background: #7E33FD; color: #000000; }
+nav a:hover { background: #7E33FD; color: #000000; transform:scale(1.04); }
 
 /* ---------- Contenu principal ---------- */
-main { max-width: 1000px; margin: 0 auto; padding: 24px 5% 48px; }
+main { 
+  max-width: 1000px; 
+  margin: 0 auto;
+  padding: 24px 5% 48px; 
+  min-height: 500px;
+}
 h1 { font-size: 2.2rem; margin: 10px 0 20px; }
-h1::after { content: ""; display: block; width: 70px; height: 6px; margin-top: 8px; background: var(--jaune); border-radius: 3px; }
+h1::after { content: ""; display: block; width: 70px; height: 6px; margin-top: 8px; background: #7E33FD; border-radius: 3px; }
 h2 { font-size: 1.6rem; margin: 0 0 16px; }
 main > section { margin: 48px 0; }
 
@@ -63,30 +111,47 @@ main > section { margin: 48px 0; }
 }
 
 .carte .titre{
-  background-color: var(--jaune);
+  background-color: #7E33FD;
   padding: 14px;
   border-radius: 14px 14px 0px 0px;
-  color: #111111;
+  color: #ffffff;
 }
 
 .carte .titre .link{
-  color: #111111;
+  color: #FFFFFF;
   padding: 5px 10px;
 }
 .carte .titre .link:hover{
-  background-color: #7E33FD;
+  background-color: #DDF849;
+  color: #111111;
   padding: 5px 10px;
   border-radius: 50px;
 }
 
 .carte .descri{
-  background-color: var(--fond);
+  background-color: #231E73;
   padding: 5px 14px;
   min-height: 250px;
-  color: #111111;
+  color: #F4F4F6;
   border-radius: 0px 0px 14px 14px;
 }
 
+body.light .carte .titre{
+  background-color: var(--jaune);
+  color: #111111;
+}
+
+body.light .carte .titre .link{
+  color: #111111;
+}
+body.light .carte .titre .link:hover{
+  background-color: #7E33FD;
+}
+
+body.light .carte .descri{
+  background-color: var(--fond);
+  color: #111111;
+}
 
 /* ---------- Encadré ---------- */
 aside {

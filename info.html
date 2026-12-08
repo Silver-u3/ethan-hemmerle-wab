@@ -1,38 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Wab</title>
-	<style>
-		body {
-			min-height: 100vh;
-			margin: 0;
-			display: grid;
-			place-items: center;
-			background: #07002d;
-			color: #fff;
-			font-family: Arial, sans-serif;
-		}
-		header {
-			width: 100%;
-			margin: 0;
-			place-items: center;
-			background: #190023;
-			color: #fff;
-			font-family: Arial, sans-serif;
-		}
-		main {
-			min-height: 100vh;
-		}
-	</style>
+	<link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
 	<header>
-		<a href="index.html"><img src="img/wab.png" alt="The logo of the websites" width="75" height="50"></a>
-		<nav>
+		<a href="index.html"><img src="img/wab.png" alt="The logo of the websites" width="75" height="50" id="logo"></a>
+		<button id="theme" type="button">☀ / ☾ Changer le thème</button>
+		<button id="burger" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+		<nav id="menu" class="menu">
 			<ul>
-				<li><a href="project1.html">Placeholder</a></li>
+				<li><a href="cine-loire-aprem/index.html">Cine</a></li>
 				<li><a href="project2.html">Placeholder</a></li>
 				<li><a href="project3.html">Placeholder</a></li>
 			</ul>
@@ -51,3 +32,6 @@
 	<footer>
 		<p><a href="info.html">Source and inspiration</a></p>
 	</footer>
+	<script src="java/script.js" defer></script>
+</body>
+</html>
