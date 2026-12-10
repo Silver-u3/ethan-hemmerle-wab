@@ -67,6 +67,8 @@ body.light a:hover{background-color: #DDF849;}
 body.light a #logo{background-color: #ffa600;}
 body.light a #logo:hover{background-color: #ffa600;}
 body.light footer{background-color: #d9ff00;}
+body.light button{background-color: #d9ff00; color:#111111;}
+body.light .slider img{background-color: #ffa600;}
 button:hover{
   transform:scale(1.04)
 }
@@ -169,3 +171,44 @@ aside h2 { margin-bottom: 4px; }
 body > footer { background: var(--noir); color: #bbb; text-align: center; padding: 28px 6%; }
 body > footer a { color: var(--jaune); }
 address { font-style: normal; }
+
+
+/* ---- slider canard ---- */
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #4b00eb
+}
+
+.slider {
+    max-width: 800px;
+    margin: auto
+}
+
+.slid{
+  display: flex;
+  justify-content: center;
+}
+
+.slider img {
+    width: 250px;
+    height: 250px;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px;
+    background-color: #7E33FD;
+}
+
+button {
+  display: block; padding: 6px 14px; border-radius: 999px;
+  background-color: #4B00EB;
+  color: #fff; text-decoration: none; font-weight: 600;
+  border-style: none;
+}
+
+.commandes {
+    display: flex;
+    justify-content: center;
+    gap: 12px
+}
