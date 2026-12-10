@@ -61,6 +61,8 @@ body.light .tag{color:#ddf849;}
 body.light #theme{background:#d9ff00;color:#111111;}
 body.light #burger{background: #d9ff00; color: #111111;}
 body.light a{background: #d9ff00; color: #111111;}
+body.light footer a{background: #F4F4F6;}
+body.light footer a:hover{background: #ffa600;}
 body.light a.cvlink{background: none; color: #4b00eb ;}
 body.light a.cvlink:hover{background: none;}
 body.light h1::after{background-color: #d9ff00;}
@@ -157,18 +159,10 @@ body.light .carte .descri{
   color: #111111;
 }
 
-/* ---------- Encadré ---------- */
-aside {
-  margin: 48px 0; padding: 20px 24px;
-  background-color: #DDF849;
-  border-radius: 14px;
-  border-left: 8px solid #4B00EB;
-}
-aside h2 { margin-bottom: 4px; }
-
 /* ---------- Pied de page ---------- */
-body > footer { background: var(--noir); color: #bbb; text-align: center; padding: 28px 6%; }
-body > footer a { color: var(--jaune); }
+body > footer { background: #231E73; color: #bbb; text-align: center; padding: 28px 6%; }
+body > footer a { color: #ffa600; background-color: #111111; padding: 5px; border-radius: 25px; }
+footer a:hover {background-color: #7E33FD; color: #111111;}
 address { font-style: normal; }
 
 
