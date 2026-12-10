@@ -61,6 +61,8 @@ body.light .tag{color:#ddf849;}
 body.light #theme{background:#d9ff00;color:#111111;}
 body.light #burger{background: #d9ff00; color: #111111;}
 body.light a{background: #d9ff00; color: #111111;}
+body.light a.cvlink{background: none; color: #4b00eb ;}
+body.light a.cvlink:hover{background: none;}
 body.light h1::after{background-color: #d9ff00;}
 body.light header{background-color: #ffa600;}
 body.light a:hover{background-color: #DDF849;}
@@ -161,9 +163,6 @@ aside {
   background-color: #DDF849;
   border-radius: 14px;
   border-left: 8px solid #4B00EB;
-  /* BONUS B : l'encadré « Le saviez-vous ? »
-     - fond jaune (#DDF849), coins arrondis de 14px
-     - une épaisse barre violette à gauche : border-left: 8px solid #4B00EB; */
 }
 aside h2 { margin-bottom: 4px; }
 
