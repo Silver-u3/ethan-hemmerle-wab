@@ -7,22 +7,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Ciné Loire, le petit cinéma associatif d'Orléans : programme, tarifs et réservation.">
   <title>Ciné Loire - Le petit cinéma d'Orléans</title>
-  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-
-  <header class="header">
-    <p><strong>Ciné</strong> Loire</p>
-    <nav class="menu">
-      <ul>
-        <li><a href="../index.html">Retour à Wab</a></li>
-        <li><a href="#programme">Programme</a></li>
-        <li><a href="#tarifs">Tarifs</a></li>
-        <li><a href="#reservation">Réserver</a></li>
-        <li><a href="#faq">FAQ</a></li>
-      </ul>
-    </nav>
-  </header>
+  <header>
+		<a href="../index.html"><img src="../img/wab.png" alt="The logo of the websites" width="75" height="50" id="logo"></a>
+		<button id="theme" type="button">☀ / ☾ Changer le thème</button>
+		<button id="burger" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+		<nav id="menu" class="menu">
+			<ul>
+				<li><a href="../cine-loire-aprem/index.html">Cine</a></li>
+				<li><a href="../canard.html">Canard</a></li>
+				<li><a href="../CV/index.html">Template CV</a></li>
+			</ul>
+		</nav>
+	</header>
 
   <main class="contenu">
     <h1>Le petit cinéma d'Orléans</h1>
@@ -143,9 +142,9 @@
   </main>
 
   <footer class="pied">
-    <p>Ciné Loire · 3 rue du Cinéma · 45000 Orléans</p>
-    <p><a href="../info.html">Information</a> · <a href="mailto:contact@cine-loire.fr">contact@cine-loire.fr</a></p>
+    <p class="footpara">Ciné Loire · 3 rue du Cinéma · 45000 Orléans</p>
+    <p><a href="../info.html">Information</a></p>
   </footer>
-
+  <script src="../java/script.js" defer></script>
 </body>
 </html>

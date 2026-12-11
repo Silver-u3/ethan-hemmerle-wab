@@ -205,3 +205,97 @@ button {
     justify-content: center;
     gap: 12px
 }
+
+/* ---------- Formulaire ---------- */
+.contenu form {
+  display: grid; gap: 6px; max-width: 560px; padding: 28px;
+  background: #111111;; border-radius: var(--rayon); box-shadow: 0 6px 18px rgba(255, 255, 255, 0.725);
+}
+.contenu label { font-weight: 600; margin-top: 8px; }
+input, select, textarea {
+  font: inherit; padding: 10px 12px; border: 2px solid #ddd; border-radius: 10px; background: #fff;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--violet); }
+input:user-invalid { border-color: #C0392B; }
+.contenu fieldset { border: 2px solid #eee; border-radius: 10px; margin-top: 10px; }
+.contenu legend { font-weight: 700; padding: 0 6px; }
+fieldset label { font-weight: 400; margin-right: 14px; }
+input[type="radio"], input[type="checkbox"] { accent-color: var(--violet); width: 18px; height: 18px; vertical-align: middle; }
+.contenu button {
+  margin-top: 14px; padding: 14px; border: 0; border-radius: 999px;
+  background: var(--violet); color: #fff; font: inherit; font-weight: 800; cursor: pointer;
+}
+.contenu button:hover { background: var(--noir); }
+
+body.light .contenu form{
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08)
+}
+
+/* ---------- Encadré ---------- */
+.contenu aside {
+  margin: 48px 0; padding: 20px 24px; border-left: 8px solid var(--violet);
+  background: #231E73; border-radius: var(--rayon);
+}
+body.light .contenu aside{
+  background-color: #F4F4F6;
+  border-left: 8px solid #ffa600;
+}
+.contenu aside h2 { margin-bottom: 4px; }
+
+/* ---------- FAQ ---------- */
+.contenu details { background: #111111; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; box-shadow: 0 3px 10px rgba(255, 255, 255, 0.823); }
+.contenu summary { font-weight: 700; cursor: pointer; }
+.contenu details[open] summary { color: var(--violet);}
+body.light .contenu details{ background: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.06);}
+
+
+/*--Carte--*/
+.contenu .grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.contenu .carte {
+  background: #111111; border-radius: var(--rayon); overflow: hidden;
+  box-shadow: 0 6px 18px rgba(255,255,255,.88); transition: transform .2s;
+  padding-bottom: 16px;
+}
+body.light .contenu .carte{
+  background: #F4F4F6;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);;
+}
+
+.contenu .carte:hover { transform: translateY(-6px); }
+.contenu .carte img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.contenu .carte > :not(img) { margin-left: 16px; margin-right: 16px; }
+.contenu .carte h3 { margin-top: 14px; margin-bottom: 4px; }
+.contenu .carte p { color: var(--gris); margin-top: 0; }
+
+
+/* ---------- Article à la une ---------- */
+.contenu .a-la-une {
+  display: grid; grid-template-columns: 1.2fr 1fr; overflow: hidden;
+  background: #333333; color: #F4F4F6; border-radius: var(--rayon);
+}
+body.light .contenu .a-la-une{
+  background-color: #111111;
+  color: #F4F4F6;
+}
+.contenu .a-la-une img { width: 100%; height: 100%; object-fit: cover; }
+.contenu .a-la-une > :not(img) { margin-left: 28px; margin-right: 28px; }
+.contenu .a-la-une h2 { margin-top: 28px; color: #ffa600; }
+.contenu .a-la-une time { color: #bbb; font-size: .9rem; }
+.contenu .a-la-une .bouton { margin-bottom: 28px; justify-self: start; }
+.contenu .a-la-une { grid-auto-flow: dense; }
+.contenu .a-la-une img { grid-column: 1; grid-row: 1 / span 10; }
+.contenu .a-la-une > :not(img) { grid-column: 2; }
+body.light .footpara{color: #333333}
+body.light . .contenu .a-la-une h2{color: var(--jaune)}
+
+/* ---------- Tableau ---------- */
+.contenu table { width: 100%; border-collapse: collapse; background: #111111; border-radius: var(--rayon); overflow: hidden; box-shadow: 0 6px 18px rgba(255, 255, 255, 0.777); }
+.contenu caption { text-align: left; font-weight: 700; padding: 0 0 10px; color: var(--gris); }
+.contenu thead th { background: #4b00eb; color: #fff; }
+.contenu th, td { padding: 12px 16px; text-align: left; }
+.contenu tbody tr:nth-child(even) { background: #333333; }
+.contenu tbody th { font-weight: 700; }
+body.light .contenu table{background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.08);}
+body.light .contenu tbody tr:nth-child(even) { background: #F1EDFF; }
+body.light thead th{background: #ffa600; color:#111111;}
